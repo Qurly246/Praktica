@@ -1,2 +1,0 @@
-# Praktica
-purpurpotapim 
